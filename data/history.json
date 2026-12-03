@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:00:10.827Z",
+  "generated_at": "2026-12-03T00:00:10.958Z",
   "timezone": "Asia/Seoul",
   "source": "claude-code-transcripts",
   "days": {
@@ -1364,6 +1364,19 @@
       "sessions": 3,
       "models": {
         "claude-opus-5-5": 74158
+      }
+    },
+    "2026-12-02": {
+      "input": 372,
+      "output": 92039,
+      "cache_read": 26643274,
+      "cache_creation": 1075479,
+      "total": 27811164,
+      "messages": 166,
+      "sessions": 7,
+      "models": {
+        "claude-opus-5-5": 88229,
+        "claude-opus-4-8": 4182
       }
     }
   }

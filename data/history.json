@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:00:10.888Z",
+  "generated_at": "2026-12-05T00:00:10.476Z",
   "timezone": "Asia/Seoul",
   "source": "claude-code-transcripts",
   "days": {
@@ -1089,28 +1089,27 @@
       }
     },
     "2026-11-02": {
-      "input": 562,
-      "output": 263521,
-      "cache_read": 40753955,
-      "cache_creation": 893434,
-      "total": 41911472,
-      "messages": 262,
-      "sessions": 4,
+      "input": 262,
+      "output": 97383,
+      "cache_read": 17650436,
+      "cache_creation": 623923,
+      "total": 18372004,
+      "messages": 129,
+      "sessions": 3,
       "models": {
-        "claude-opus-5-5": 264083
+        "claude-opus-5-5": 97645
       }
     },
     "2026-11-03": {
-      "input": 268,
-      "output": 98466,
-      "cache_read": 15533115,
-      "cache_creation": 708332,
-      "total": 16340181,
-      "messages": 120,
-      "sessions": 4,
+      "input": 184,
+      "output": 64502,
+      "cache_read": 11456290,
+      "cache_creation": 609323,
+      "total": 12130299,
+      "messages": 80,
+      "sessions": 3,
       "models": {
-        "claude-opus-5-5": 94897,
-        "claude-opus-4-8": 3837
+        "claude-opus-5-5": 64686
       }
     },
     "2026-11-04": {
@@ -1119,8 +1118,8 @@
       "cache_read": 58266400,
       "cache_creation": 1165614,
       "total": 59739939,
-      "messages": 346,
-      "sessions": 6,
+      "messages": 344,
+      "sessions": 5,
       "models": {
         "claude-opus-5-5": 100285,
         "claude-opus-4-8": 207640
@@ -1388,6 +1387,18 @@
       "sessions": 4,
       "models": {
         "claude-opus-5-5": 72736
+      }
+    },
+    "2026-12-04": {
+      "input": 320,
+      "output": 139168,
+      "cache_read": 23245176,
+      "cache_creation": 1454544,
+      "total": 24839208,
+      "messages": 148,
+      "sessions": 6,
+      "models": {
+        "claude-opus-5-5": 139488
       }
     }
   }

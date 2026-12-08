@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:00:12.572Z",
+  "generated_at": "2026-12-08T00:00:18.262Z",
   "timezone": "Asia/Seoul",
   "source": "claude-code-transcripts",
   "days": {
@@ -1126,15 +1126,15 @@
       }
     },
     "2026-11-05": {
-      "input": 184,
-      "output": 96129,
-      "cache_read": 6747846,
-      "cache_creation": 811863,
-      "total": 7656022,
-      "messages": 88,
-      "sessions": 4,
+      "input": 168,
+      "output": 90698,
+      "cache_read": 6386644,
+      "cache_creation": 785332,
+      "total": 7262842,
+      "messages": 80,
+      "sessions": 3,
       "models": {
-        "claude-opus-5-5": 14737,
+        "claude-opus-5-5": 9290,
         "claude-haiku-5-5": 16214,
         "claude-opus-4-8": 65362
       }
@@ -1423,6 +1423,18 @@
       "sessions": 1,
       "models": {
         "claude-opus-5-5": 17706
+      }
+    },
+    "2026-12-07": {
+      "input": 364,
+      "output": 147170,
+      "cache_read": 20104631,
+      "cache_creation": 1435341,
+      "total": 21687506,
+      "messages": 162,
+      "sessions": 6,
+      "models": {
+        "claude-opus-5-5": 147534
       }
     }
   }

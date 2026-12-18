@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:00:13.253Z",
+  "generated_at": "2026-12-18T00:00:12.075Z",
   "timezone": "Asia/Seoul",
   "source": "claude-code-transcripts",
   "days": {
@@ -1101,27 +1101,27 @@
       }
     },
     "2026-11-03": {
-      "input": 184,
-      "output": 64502,
-      "cache_read": 11456290,
-      "cache_creation": 609323,
-      "total": 12130299,
-      "messages": 80,
-      "sessions": 3,
+      "input": 178,
+      "output": 60512,
+      "cache_read": 11344777,
+      "cache_creation": 587511,
+      "total": 11992978,
+      "messages": 77,
+      "sessions": 2,
       "models": {
-        "claude-opus-5-5": 64686
+        "claude-opus-5-5": 60690
       }
     },
     "2026-11-04": {
-      "input": 702,
-      "output": 304303,
-      "cache_read": 57972796,
-      "cache_creation": 1144527,
-      "total": 59422328,
-      "messages": 337,
-      "sessions": 4,
+      "input": 696,
+      "output": 301707,
+      "cache_read": 57845236,
+      "cache_creation": 1115645,
+      "total": 59263284,
+      "messages": 334,
+      "sessions": 3,
       "models": {
-        "claude-opus-5-5": 97365,
+        "claude-opus-5-5": 94763,
         "claude-opus-4-8": 207640
       }
     },
@@ -1218,15 +1218,15 @@
       }
     },
     "2026-11-16": {
-      "input": 636,
-      "output": 181610,
-      "cache_read": 48660095,
-      "cache_creation": 1926556,
-      "total": 50768897,
-      "messages": 279,
-      "sessions": 6,
+      "input": 514,
+      "output": 143623,
+      "cache_read": 44083307,
+      "cache_creation": 1832493,
+      "total": 46059937,
+      "messages": 230,
+      "sessions": 5,
       "models": {
-        "claude-opus-5-5": 182246
+        "claude-opus-5-5": 144137
       }
     },
     "2026-11-17": {
@@ -1522,6 +1522,19 @@
       "sessions": 2,
       "models": {
         "claude-opus-5-5": 11298
+      }
+    },
+    "2026-12-17": {
+      "input": 1642,
+      "output": 557250,
+      "cache_read": 136331986,
+      "cache_creation": 3777646,
+      "total": 140668524,
+      "messages": 746,
+      "sessions": 7,
+      "models": {
+        "claude-opus-5-5": 548798,
+        "claude-opus-4-8": 10094
       }
     }
   }

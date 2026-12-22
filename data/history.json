@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:00:15.585Z",
+  "generated_at": "2026-12-22T00:00:13.751Z",
   "timezone": "Asia/Seoul",
   "source": "claude-code-transcripts",
   "days": {
@@ -920,27 +920,27 @@
       }
     },
     "2026-10-13": {
-      "input": 230,
-      "output": 95020,
-      "cache_read": 12212960,
-      "cache_creation": 276288,
-      "total": 12584498,
-      "messages": 114,
-      "sessions": 2,
+      "input": 96,
+      "output": 35369,
+      "cache_read": 4569979,
+      "cache_creation": 144581,
+      "total": 4750025,
+      "messages": 48,
+      "sessions": 1,
       "models": {
-        "claude-opus-5-5": 95250
+        "claude-opus-5-5": 35465
       }
     },
     "2026-10-14": {
-      "input": 180,
-      "output": 45919,
-      "cache_read": 11901533,
-      "cache_creation": 578711,
-      "total": 12526343,
-      "messages": 89,
-      "sessions": 2,
+      "input": 66,
+      "output": 17493,
+      "cache_read": 5451385,
+      "cache_creation": 337154,
+      "total": 5806098,
+      "messages": 33,
+      "sessions": 1,
       "models": {
-        "claude-opus-5-5": 46099
+        "claude-opus-5-5": 17559
       }
     },
     "2026-10-15": {
@@ -1064,16 +1064,15 @@
       }
     },
     "2026-10-29": {
-      "input": 216,
-      "output": 68155,
-      "cache_read": 16413859,
-      "cache_creation": 476558,
-      "total": 16958788,
-      "messages": 108,
-      "sessions": 2,
+      "input": 150,
+      "output": 42803,
+      "cache_read": 10484556,
+      "cache_creation": 292532,
+      "total": 10820041,
+      "messages": 75,
+      "sessions": 1,
       "models": {
-        "claude-opus-5-5": 55136,
-        "claude-opus-4-8": 13235
+        "claude-opus-5-5": 42953
       }
     },
     "2026-10-30": {
@@ -1179,16 +1178,16 @@
       }
     },
     "2026-11-11": {
-      "input": 220,
-      "output": 57398,
-      "cache_read": 14765064,
-      "cache_creation": 502224,
-      "total": 15324906,
-      "messages": 102,
-      "sessions": 4,
+      "input": 176,
+      "output": 49402,
+      "cache_read": 13432851,
+      "cache_creation": 463342,
+      "total": 13945771,
+      "messages": 80,
+      "sessions": 3,
       "models": {
         "claude-opus-5-5": 49138,
-        "claude-opus-4-8": 8480
+        "claude-opus-4-8": 440
       }
     },
     "2026-11-12": {
@@ -1205,28 +1204,28 @@
       }
     },
     "2026-11-13": {
-      "input": 390,
-      "output": 154838,
-      "cache_read": 39977106,
-      "cache_creation": 2367173,
-      "total": 42499507,
-      "messages": 178,
-      "sessions": 5,
+      "input": 358,
+      "output": 147735,
+      "cache_read": 38872198,
+      "cache_creation": 2286965,
+      "total": 41307256,
+      "messages": 162,
+      "sessions": 4,
       "models": {
         "claude-opus-5-5": 140531,
-        "claude-opus-4-8": 14697
+        "claude-opus-4-8": 7562
       }
     },
     "2026-11-16": {
-      "input": 514,
-      "output": 143623,
-      "cache_read": 44083307,
-      "cache_creation": 1832493,
-      "total": 46059937,
-      "messages": 230,
-      "sessions": 5,
+      "input": 498,
+      "output": 129244,
+      "cache_read": 43640291,
+      "cache_creation": 1793800,
+      "total": 45563833,
+      "messages": 222,
+      "sessions": 4,
       "models": {
-        "claude-opus-5-5": 144137
+        "claude-opus-5-5": 129742
       }
     },
     "2026-11-17": {
@@ -1268,15 +1267,15 @@
       }
     },
     "2026-11-20": {
-      "input": 802,
-      "output": 336300,
-      "cache_read": 118353205,
-      "cache_creation": 963873,
-      "total": 119654180,
-      "messages": 396,
-      "sessions": 3,
+      "input": 792,
+      "output": 334007,
+      "cache_read": 118124883,
+      "cache_creation": 940597,
+      "total": 119400279,
+      "messages": 391,
+      "sessions": 2,
       "models": {
-        "claude-opus-5-5": 43162,
+        "claude-opus-5-5": 40859,
         "claude-opus-4-8": 293940
       }
     },
@@ -1548,6 +1547,19 @@
       "models": {
         "claude-opus-5-5": 225312,
         "claude-opus-4-8": 87663
+      }
+    },
+    "2026-12-21": {
+      "input": 204,
+      "output": 54745,
+      "cache_read": 25451501,
+      "cache_creation": 1105477,
+      "total": 26611927,
+      "messages": 90,
+      "sessions": 4,
+      "models": {
+        "claude-sonnet-5-5": 669,
+        "claude-opus-5-5": 54280
       }
     }
   }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:00:09.953Z",
+  "generated_at": "2026-12-24T00:00:15.145Z",
   "timezone": "Asia/Seoul",
   "source": "claude-code-transcripts",
   "days": {
@@ -1574,6 +1574,22 @@
         "claude-sonnet-5-5": 320,
         "claude-opus-5-5": 291603,
         "claude-opus-5-6": 18376
+      }
+    },
+    "2026-12-23": {
+      "input": 1330,
+      "output": 392297,
+      "cache_read": 110313552,
+      "cache_creation": 3422346,
+      "total": 114129525,
+      "messages": 583,
+      "sessions": 12,
+      "models": {
+        "claude-sonnet-5-6": 427,
+        "claude-opus-5-6": 10829,
+        "claude-opus-5-5": 262813,
+        "claude-mythos-5-2": 114908,
+        "claude-haiku-5-5": 4650
       }
     }
   }
